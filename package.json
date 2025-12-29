@@ -1,0 +1,21 @@
+
+{
+  "name": "adala-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^6.0.0",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "recharts": "^3.6.0",
+    "@google/genai": "^1.34.0",
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
